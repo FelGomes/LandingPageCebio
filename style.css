@@ -1,0 +1,1090 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #d5ede26c;
+}
+
+:root {
+    --corPrincipal: #0f9e30;
+    --corDestaque: #86BE5B;
+    --corSecundaria: #D5EDE2;
+    --corFundoSecundario: #142624;
+    --corTextoPreto: #0e1713;
+    --corTextoEscuro: #23332b;
+    --corTextoMuted: #4a6356;
+
+}
+
+
+
+#firstImage {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 630px;
+    object-fit: cover;
+    z-index: 1;
+    filter: brightness(50%);
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    z-index: 2;
+    position: relative;
+
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    margin-top: 30px;
+    align-items: center;
+    top: 0;
+    left: 0;
+
+
+}
+
+.logo {
+    position: relative;
+    color: white;
+}
+
+
+.linksProjeto {
+    display: flex;
+    gap: 50px;
+}
+
+.linksProjeto li {
+    list-style: none;
+}
+
+.linksProjeto a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    position: relative;
+    transition: color 0.3 ease;
+}
+
+
+.linksProjeto a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    background-color: white;
+    transition: width 0.3s ease;
+}
+
+.linksProjeto a:hover::after {
+    width: 100%;
+}
+
+.btnAcess {
+    width: 150px;
+    height: 40px;
+    background-color: var(--corPrincipal);
+    color: white;
+    font-weight: 600;
+    font-size: 11pt;
+    border-radius: 10px;
+    border: 1px solid var(--corPrincipal);
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.btnAcess:hover {
+    transform: translate(2px, -5px);
+}
+
+
+.infoMain {
+    display: flex;
+    justify-content: flex-start;
+    width: 20%;
+    margin-left: 170px;
+    margin-top: 120px;
+    flex-flow: column wrap;
+    color: white;
+    position: relative;
+    z-index: 5;
+
+}
+
+.infoMain h1 {
+    font-weight: 800;
+    font-size: 27pt;
+}
+
+.infoMain p {
+    line-height: 1.5;
+    margin-top: 10px;
+    margin-bottom: 30px;
+    text-align: justify;
+
+}
+
+.modifyText {
+    color: var(--corDestaque);
+}
+
+
+#btnMeetUs {
+    height: 45px;
+    font-size: 11pt;
+    font-weight: 600;
+    background-color: transparent;
+    border: 1px solid var(--corPrincipal);
+    color: white;
+    border-radius: 10px;
+    /* border: none; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+
+}
+
+#btnMeetUs:hover {
+    transform: translateY(-5px);
+}
+
+.sobre {
+    position: relative;
+    z-index: 5;
+    margin-top: 100px;
+    padding-top: 30px;
+    padding-left: 170px;
+    display: flex;
+    gap: 305px;
+
+}
+
+.Project {
+    width: 40%;
+}
+
+.Project h2 {
+    font-size: 24pt;
+}
+
+.Project h5 {
+    background-color: var(--corSecundaria);
+    width: 80px;
+    height: 20px;
+    border-radius: 15px;
+    text-align: center;
+    padding-top: 3px;
+    color: var(--corPrincipal);
+}
+
+.ProjectImage img {
+    width: 60%;
+    /* margin-right: 0px; */
+    /* filter: brightness(100%); */
+    overflow: hidden;
+
+}
+
+#img2 {
+    border-radius: 15px;
+    width: 550px;
+    margin-top: 30px;
+}
+
+
+.logos {
+    width: 80px;
+}
+
+#infoAbout {
+    background-color: var(--corSecundaria);
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-radius: 15px;
+    width: 92%;
+    gap: 30px;
+    /* box-shadow: 2px 2px 5px rgba(123, 255, 0, 0.205); */
+
+}
+
+#infoAbout p {
+    font-size: 12pt;
+    text-align: center;
+    font-weight: 500;
+}
+
+
+.beneficios {
+    margin-top: 50px;
+    display: flex;
+    flex-flow: column wrap;
+    align-items: center;
+}
+
+.beneficios h5 {
+    text-align: center;
+    background-color: var(--corSecundaria);
+    width: 105px;
+    height: 25px;
+    border-radius: 15px;
+    padding-top: 7px;
+    color: var(--corPrincipal);
+    margin: 0 auto;
+}
+
+.beneficios h3 {
+    text-align: center;
+    font-size: 18pt;
+}
+
+.listGroups {
+    display: grid;
+    width: 88%;
+    padding: 10px;
+    margin-left: 100px;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.groups {
+    border: 1px solid rgba(0, 0, 0, 0.048);
+    background-color: rgba(255, 255, 255, 0.336);
+    border-radius: 10px;
+    display: flex;
+    flex-flow: row wrap;
+    padding: 15px;
+    padding-left: 20px;
+    width: 250px;
+    /* background-color: #0f9e30; */
+    justify-content: center;
+    box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.089);
+    transition: all 0.3s ease;
+}
+
+.groups:hover {
+    transform: translate(-4px, -8px);
+    box-shadow: 1px 1px 4px #0f9e302d;
+
+}
+
+.iconGroups {
+    /* background-color: #0f9e30; */
+    padding-top: 20px;
+    font-size: 18pt;
+    color: var(--corPrincipal);
+
+}
+
+
+
+.infoGroup {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.infoGroup h4 {
+    text-align: start;
+    padding-left: 20px;
+    margin-bottom: 5px;
+}
+
+
+.funcionamento {
+    background-color: var(--corFundoSecundario);
+    padding-left: 165px;
+    margin-top: 40px;
+    padding-bottom: 40px;
+}
+
+
+.subtitulo>h5 {
+    color: #86BE5B;
+    padding-top: 45px;
+    margin-bottom: 2px;
+}
+
+.subtitulo>h2 {
+    color: white;
+    font-size: 24pt;
+
+}
+
+.etapas {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    width: 70%;
+    margin-top: 10px;
+    /* background-color: red; */
+}
+
+/* Linha que liga as bolinhas */
+.etapas::before {
+    content: "";
+    position: absolute;
+    top: 30px;
+    left: 10%;
+    right: 10%;
+    border-top: 2px dashed #c9e5dc7a;
+    z-index: 0;
+}
+
+.etapa {
+    width: 22%;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.etapa>h5,
+.etapa p {
+    color: white;
+}
+
+.bolinha {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 15px;
+    border: 2px solid #238b68;
+    border-radius: 50%;
+    background: #f5fffb;
+    display: flex;
+    color: var(--corPrincipal);
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+}
+
+.saibaMais {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* width: 100vw; */
+    position: relative;
+    z-index: 10;
+    margin-top: 60px;
+}
+
+.content {
+    /* background-color: yellow; */
+    display: flex;
+    background: linear-gradient(90deg, #015234 40%, #026539 100%);
+    border-radius: 20px;
+
+}
+
+.contentInfo {
+    /* background-color: #0f9e30; */
+    width: 60%;
+
+}
+
+.contentInfo h3 {
+    color: white;
+    font-weight: 700;
+    font-size: 18pt;
+    margin-bottom: 5px;
+}
+
+.contentInfo p {
+    line-height: 1.1;
+    color: white;
+}
+
+#imagemContent {
+    object-fit: contain;
+    width: 120px;
+}
+
+.contentButton {
+    display: flex;
+    width: 30%;
+    flex-flow: row;
+    align-items: center;
+    gap: 15px;
+}
+
+#saibaMais {
+    width: 140px;
+    height: 45px;
+    background-color: transparent;
+    border: 2px solid var(--corPrincipal);
+    color: white;
+    font-size: 13pt;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+#saibaMais:hover {
+    transform: translate(2px, -5px);
+    background-color: var(--corPrincipal);
+    color: white;
+
+}
+
+#AcessarSistema {
+    width: 250px;
+    height: 45px;
+    background-color: white;
+    border: none;
+    color: var(--corPrincipal);
+    font-size: 14pt;
+    cursor: pointer;
+    border-radius: 10px;
+    font-weight: 700;
+    transition: all 0.4s ease;
+
+}
+
+#AcessarSistema:hover {
+    transform: translate(2px, -5px);
+    background-color: rgb(243, 240, 240);
+
+}
+
+
+.footer-site {
+    background-color: var(--corSecundaria);
+    color: var(--corTextoPreto);
+    padding: 50px 20px 20px 20px;
+    border-top: 4px solid var(--corPrincipal);
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Grade em colunas */
+.footer-columns {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-bottom: 35px;
+}
+
+/* Títulos dos tópicos (H3) em Verde Principal (#0f9e30) */
+.footer-col h3 {
+    color: var(--corPrincipal);
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    position: relative;
+    padding-bottom: 8px;
+}
+
+/* Linha decorativa abaixo do título usando o tom de destaque */
+.footer-col h3::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 35px;
+    height: 3px;
+    background-color: var(--corPrincipal);
+    border-radius: 2px;
+}
+
+/* Parágrafos e escritas em geral em texto escuro */
+.footer-col p {
+    color: var(--corTextoEscuro);
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 8px;
+}
+
+/* Links escuros que ganham destaque verde ao passar o mouse */
+.footer-col ul li a {
+    color: var(--corTextoPreto);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.footer-col ul li a:hover {
+    color: var(--corPrincipal);
+}
+
+/* Tags superiores dos tópicos */
+.footer-tag {
+    display: inline-block;
+    background: rgba(15, 158, 48, 0.12);
+    color: var(--corPrincipal);
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    margin-bottom: 8px;
+    border: 1px solid rgba(15, 158, 48, 0.25);
+}
+
+/* Caixa de Agradecimento (Com fundo branco para criar contraste com o verde claro) */
+.footer-thanks {
+    background: #ffffff;
+    border: 1px solid rgba(15, 158, 48, 0.3);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+.footer-thanks h4 {
+    color: var(--corPrincipal);
+    font-size: 1.05rem;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.footer-thanks p {
+    color: var(--corTextoEscuro);
+    font-size: 0.9rem;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.5;
+}
+
+/* Faixa Inferior de Direitos Reservados */
+.footer-bottom {
+    border-top: 1px solid rgba(15, 158, 48, 0.2);
+    padding-top: 18px;
+    text-align: center;
+    color: var(--corTextoMuted);
+    font-size: 0.85rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-bottom p {
+    margin: 0;
+    color: var(--corTextoMuted);
+}
+
+.footer-bottom-links {
+    display: flex;
+    gap: 15px;
+}
+
+.footer-bottom-links a {
+    color: var(--corTextoMuted);
+    text-decoration: none;
+}
+
+.footer-bottom-links a:hover {
+    color: var(--corPrincipal);
+}
+
+/* Responsividade para Celular */
+@media (max-width: 768px) {
+
+
+    .footer-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+
+/* =========================================================
+RESPONSIVIDADE - TABLET
+========================================================= */
+
+@media (max-width: 1024px) {
+
+    /* ---------- HEADER ---------- */
+
+    nav {
+        padding: 0 30px;
+        justify-content: space-between;
+    }
+
+    .linksProjeto {
+        gap: 25px;
+    }
+
+    .infoMain {
+        width: 45%;
+        margin-left: 80px;
+    }
+
+    /* ---------- SOBRE ---------- */
+
+    .sobre {
+        padding-left: 80px;
+        padding-right: 50px;
+        gap: 60px;
+    }
+
+    .Project {
+        width: 50%;
+    }
+
+    .ProjectImages {
+        width: 50%;
+    }
+
+    #img2 {
+        width: 100%;
+    }
+
+    /* ---------- BENEFÍCIOS ---------- */
+
+    .listGroups {
+        width: 90%;
+        margin-left: 0;
+        grid-template-columns: repeat(2, 1fr);
+        justify-items: center;
+    }
+
+    /* ---------- COMO FUNCIONA ---------- */
+
+    .funcionamento {
+        padding-left: 80px;
+        padding-right: 40px;
+    }
+
+    .etapas {
+        width: 90%;
+    }
+
+    /* ---------- CTA ---------- */
+
+    .content {
+        width: 90%;
+    }
+
+    .contentInfo {
+        width: 50%;
+    }
+
+    .contentButton {
+        width: 40%;
+    }
+}
+
+
+/* =========================================================
+RESPONSIVIDADE - CELULAR
+========================================================= */
+
+@media (max-width: 768px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    /* ---------- HEADER ---------- */
+
+    .header {
+        width: 100%;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 20px;
+        padding: 0 20px;
+    }
+
+    .logo {
+        text-align: center;
+    }
+
+    .logo h3 {
+        font-size: 18px;
+        margin: 0;
+    }
+
+    .linksProjeto {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding: 0;
+        margin: 0;
+    }
+
+    .linksProjeto li {
+        list-style: none;
+    }
+
+    .linksProjeto a {
+        font-size: 14px;
+    }
+
+    .btnAcess {
+        width: 180px;
+    }
+
+
+    /* ---------- IMAGEM PRINCIPAL ---------- */
+
+    #firstImage {
+        width: 100%;
+        height: 700px;
+        object-fit: cover;
+    }
+
+
+    /* ---------- TEXTO PRINCIPAL ---------- */
+
+    .infoMain {
+        width: auto;
+        margin: 70px 25px 0;
+        text-align: center;
+        align-items: center;
+    }
+
+    .infoMain h1 {
+        font-size: 25px;
+        line-height: 1.3;
+        margin-bottom: 15px;
+    }
+
+    .infoMain p {
+        font-size: 14px;
+        text-align: center;
+        line-height: 1.6;
+        margin-bottom: 25px;
+    }
+
+    #btnMeetUs {
+        width: 220px;
+        font-size: 13px;
+    }
+
+
+    /* ---------- SOBRE ---------- */
+
+    .sobre {
+        margin-top: 80px;
+        padding: 30px 25px;
+        flex-direction: column;
+        gap: 30px;
+        align-items: center;
+    }
+
+    .Project {
+        width: 100%;
+    }
+
+    .Project h2 {
+        font-size: 23px;
+        text-align: center;
+    }
+
+    .Project h5 {
+        margin: 0 auto;
+    }
+
+    .Project p {
+        font-size: 14px;
+        line-height: 1.6;
+        text-align: justify;
+    }
+
+    .ProjectImages {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    #img2 {
+        width: 100%;
+        max-width: 500px;
+        margin-top: 10px;
+    }
+
+
+    /* ---------- INFORMAÇÕES SOBRE O PROJETO ---------- */
+
+    .sobre {
+        /* background-color: red; */
+        margin-top: 120px;
+    }
+
+    #infoAbout {
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        box-sizing: border-box;
+    }
+
+    #infoAbout p {
+        width: 100%;
+        font-size: 13px;
+        margin: 5px 0;
+    }
+
+    .logos {
+        width: 65px;
+    }
+
+
+    /* ---------- BENEFÍCIOS ---------- */
+
+    .beneficios {
+        margin-top: 30px;
+        padding: 0 20px;
+    }
+
+    .beneficios h3 {
+        font-size: 19px;
+        line-height: 1.4;
+        text-align: center;
+    }
+
+    .listGroups {
+        width: 100%;
+        margin-left: 0;
+        padding: 10px 0;
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .groups {
+        width: 100%;
+        max-width: 350px;
+        box-sizing: border-box;
+    }
+
+    .infoGroup h4 {
+        font-size: 16px;
+        text-align: center;
+        padding-left: 0;
+    }
+
+    .infoGroup p {
+        font-size: 14px;
+        text-align: center;
+    }
+
+
+    /* ---------- COMO FUNCIONA ---------- */
+
+    .funcionamento {
+        margin-top: 30px;
+        padding: 30px 25px 40px;
+    }
+
+    .subtitulo {
+        text-align: center;
+    }
+
+    .subtitulo>h5 {
+        padding-top: 0;
+    }
+
+    .subtitulo>h2 {
+        font-size: 23px;
+        line-height: 1.3;
+    }
+
+    .etapas {
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 35px;
+        margin-top: 30px;
+    }
+
+    /* Remove a linha horizontal no celular */
+    .etapas::before {
+        display: none;
+    }
+
+    .etapa {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .etapa>h5 {
+        margin-bottom: 5px;
+    }
+
+    .etapa p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+
+    /* ---------- SAIBA MAIS ---------- */
+
+    .saibaMais {
+        margin-top: 40px;
+    }
+
+    .content {
+        width: 100%;
+        padding: 25px 20px;
+        box-sizing: border-box;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .contentImage {
+        display: flex;
+        justify-content: center;
+    }
+
+    #imagemContent {
+        width: 90px;
+    }
+
+    .contentInfo {
+        width: 100%;
+    }
+
+    .contentInfo h3 {
+        font-size: 18px;
+    }
+
+    .contentInfo p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .contentButton {
+        width: 100%;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #saibaMais,
+    #AcessarSistema {
+        width: 100%;
+        max-width: 280px;
+    }
+
+
+    /* ---------- FOOTER ---------- */
+
+    .footer-site {
+        padding: 40px 20px 20px;
+    }
+
+    .footer-columns {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .footer-col {
+        text-align: center;
+    }
+
+    .footer-col h3::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .footer-col p {
+        font-size: 14px;
+    }
+
+    .footer-col ul {
+        padding: 0;
+    }
+
+    .footer-thanks {
+        padding: 15px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-bottom-links {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
+
+/* =========================================================
+CELULARES PEQUENOS
+========================================================= */
+
+@media (max-width: 480px) {
+
+    #firstImage {
+        height: 650px;
+    }
+
+    .infoMain {
+        margin-top: 50px;
+    }
+
+    .infoMain h1 {
+        font-size: 22px;
+    }
+
+    .infoMain p {
+        font-size: 13px;
+    }
+
+    .Project h2 {
+        font-size: 21px;
+    }
+
+    .beneficios h3 {
+        font-size: 17px;
+    }
+
+    .groups {
+        padding: 15px;
+    }
+
+    .subtitulo>h2 {
+        font-size: 21px;
+    }
+
+    .contentInfo h3 {
+        font-size: 17px;
+    }
+
+    .footer-site {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+}
