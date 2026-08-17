@@ -26,7 +26,7 @@ body {
     position: absolute;
     top: 0;
     left: 0;
-    width: 100vw;
+    width: 100%;
     height: 630px;
     object-fit: cover;
     z-index: 1;
@@ -313,6 +313,7 @@ nav {
     padding-left: 165px;
     margin-top: 40px;
     padding-bottom: 40px;
+    /* background-color: red; */
 }
 
 
@@ -334,7 +335,7 @@ nav {
     position: relative;
     width: 70%;
     margin-top: 10px;
-    /* background-color: red; */
+    /* background-color: green; */
 }
 
 /* Linha que liga as bolinhas */
@@ -377,11 +378,13 @@ nav {
 .saibaMais {
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-start;
     /* width: 100vw; */
     position: relative;
     z-index: 10;
     margin-top: 60px;
+    /* background-color: red; */
+    width: 100%;
 }
 
 .content {
@@ -688,11 +691,16 @@ RESPONSIVIDADE - TABLET
     /* ---------- CTA ---------- */
 
     .content {
-        width: 90%;
+        width: 100%;
+        padding-right: 5px;
     }
 
     .contentInfo {
         width: 50%;
+    }
+
+    #saibaMais {
+        font-size: 11pt;
     }
 
     .contentButton {
