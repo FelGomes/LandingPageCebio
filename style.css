@@ -356,6 +356,10 @@ nav {
     z-index: 1;
 }
 
+.textoEtapas{
+    text-align: center;
+}
+
 .etapa>h5,
 .etapa p {
     color: white;
