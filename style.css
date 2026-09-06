@@ -21,6 +21,10 @@ body {
 }
 
 
+html {
+    scroll-behavior: smooth;
+}
+
 
 #firstImage {
     position: absolute;
@@ -38,7 +42,7 @@ body {
     justify-content: center;
     z-index: 2;
     position: relative;
-
+  
 }
 
 nav {
@@ -356,7 +360,7 @@ nav {
     z-index: 1;
 }
 
-.textoEtapas{
+.textoEtapas {
     text-align: center;
 }
 
@@ -561,10 +565,14 @@ nav {
     background: #ffffff;
     border: 1px solid rgba(15, 158, 48, 0.3);
     border-radius: 10px;
-    padding: 20px;
+    padding: 5px 20px 30px;
     text-align: center;
     margin-bottom: 25px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    display: flex;
+    flex-flow: column wrap;
+    align-items: center;
+    justify-content: center;
 }
 
 .footer-thanks h4 {
@@ -1038,7 +1046,7 @@ RESPONSIVIDADE - CELULAR
     }
 
     .footer-thanks {
-        padding: 15px;
+        padding-top: 15px;
     }
 
     .footer-bottom {

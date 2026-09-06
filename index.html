@@ -4,52 +4,62 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Landing Page</title>
+    <title>
+        FarmView | Monitoramento inteligente para agricultura vertical
+    </title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
     <link rel="shortcut icon" href="logo.ico" type="image/x-icon">
 
-   
+    <meta name="description"
+        content="FarmView é um sistema inteligente para monitoramento e controle de cultivos em agricultura vertical, auxiliando estudantes e pesquisadores.">
+
+
 </head>
 
 <body>
 
     <div class="fulltela">
-        <img src="alfaceFundo.png" id="firstImage" alt="images fundo">
-        <div class="header">
-            <nav>
+        <img src="alfaceFundo.png" id="firstImage" alt="Cultivo de alface em sistema de agricultura vertical">
+        <header class="header">
+            <nav aria-label="Navegação principal">
                 <div class="logo">
                     <a href="#inicio"><img src="Farmview.png" style="width: 250px;" alt="logo cebio"></a>
 
                 </div>
 
-                <div class="linksProjeto">
+                <ul class="linksProjeto">
                     <li><a href="#inicio">Início</a></li>
                     <li><a href="#sobre">Sobre o projeto</a></li>
                     <li><a href="#beneficios">Benefícios</a></li>
                     <li><a href="#comoFunciona">Como Funciona</a></li>
 
-                </div>
+                </ul>
 
                 <div class="botaoSistema">
                     <button type="button" class="btnAcess">Acessar sistema</button>
                 </div>
 
+                <!-- Semanticamente, fica mais agradavel -->
+                <!-- <a href="/sistema" class="btnAcess"> Acessar sistema </a> -->
+
             </nav>
-        </div>
+        </header>
 
 
-        <div id="inicio" class="infoMain" >
+        <section id="inicio" class="infoMain">
             <h1> Tecnologia e <span class="modifyText">Sustentabilidade</span> cultivando o futuro</h1>
             <p> Um sistema inteligente para monitoramento e controle de cultivos em ambiente vertical, de forma prática,
                 segura e sustentável.</p>
 
-            <button type="button" onclick="window.open('https://www.instagram.com/cebio.ceres?igsh=eWhldXpidjA1ajY3', '_blank')" id="btnMeetUs"> <i class="bi bi-instagram"></i> Conheça nosso trabalho</button>
-        </div>
+            <button type="button"
+                onclick="window.open('https://www.instagram.com/cebio.ceres?igsh=eWhldXpidjA1ajY3', '_blank')"
+                id="btnMeetUs"> <i class="bi bi-instagram"></i> Conheça nosso trabalho</button>
+        </section>
 
 
 
-        <div id="sobre" class="sobre">
+        <section id="sobre" class="sobre">
 
             <div class="Project">
                 <h5>Sobre</h5>
@@ -73,21 +83,21 @@
 
             <div class="ProjectImages">
 
-                <img id="img2" src="imagem2Vertical.png" alt="Imagem 2">
+                <img id="img2" src="imagem2Vertical.png" alt="Estrutura de cultivo vertical em ambiente controlado">
 
             </div>
 
-        </div>
+        </section>
 
 
-        <div id="beneficios" class="beneficios">
+        <section id="beneficios" class="beneficios">
             <h5>Benefícios</h5>
 
             <h3>Impactando <span class="modifyText" style="color: var(--corPrincipal);"> pessoas, ciência e o meio
                     ambiente</span></h3>
 
             <div class="listGroups">
-                <div class="groups">
+                <article class="groups">
                     <div class="iconGroups">
                         <i class="bi bi-leaf-fill"></i>
                     </div>
@@ -96,9 +106,9 @@
                         <p>Menor consumo de água, solo e espaço, com maior eficiência no cultivo.</p>
                     </div>
 
-                </div>
+                </article>
 
-                <div class="groups">
+                <article class="groups">
                     <div class="iconGroups">
                         <i class="bi bi-mortarboard"></i>
                     </div>
@@ -107,9 +117,9 @@
                         <p>Ferramenta essencial para projetos acadêmicos e cíentificos.</p>
                     </div>
 
-                </div>
+                </article>
 
-                <div class="groups">
+                <article class="groups">
                     <div class="iconGroups">
                         <i class="bi bi-bar-chart-fill"></i>
                     </div>
@@ -118,9 +128,9 @@
                         <p>Ambiente controlado que proporciona melhores resultados no cultivo.</p>
                     </div>
 
-                </div>
+                </article>
 
-                <div class="groups">
+                <article class="groups">
                     <div class="iconGroups">
                         <i class="bi bi-globe-americas" style="text-align: start;"></i>
                     </div>
@@ -129,14 +139,14 @@
                         <p>Agricultura urbana, segura e alinhada aos Objetivos de Desenvolvimento sustentável.</p>
                     </div>
 
-                </div>
+                </article>
             </div>
 
-        </div>
+        </section>
 
 
 
-        <div id="comoFunciona" class="funcionamento">
+        <section id="comoFunciona" class="funcionamento">
             <div class="subtitulo">
                 <h5>Como Funciona</h5>
 
@@ -198,7 +208,7 @@
 
 
 
-        </div>
+        </section>
 
         <!-- INÍCIO DO FOOTER -->
         <footer class="footer-site">
@@ -208,7 +218,7 @@
                 <div class="footer-columns">
 
                     <!-- Coluna 1: IF Goiano -->
-                    <div class="footer-col">
+                    <section class="footer-col">
                         <span class="footer-tag">Execução & Pesquisa</span>
                         <h3>IF Goiano</h3>
                         <p>Instituto Federal Goiano — Propulsionando a educação, ciência, tecnologia e inovação voltadas
@@ -216,10 +226,10 @@
                         <ul>
                             <li><a href="https://www.ifgoiano.edu.br" target="_blank">▸ Portal IF Goiano</a></li>
                         </ul>
-                    </div>
+                    </section>
 
                     <!-- Coluna 2: CeBioBrasil -->
-                    <div class="footer-col">
+                    <section class="footer-col">
                         <span class="footer-tag">Centro de Excelência</span>
                         <h3>Cebio Brasil</h3>
                         <p>Centro de Excelência em Bioinsumos — Referência em soluções biológicas, biotecnologia e
@@ -227,10 +237,10 @@
                         <ul>
                             <li><a href="https://CebioBrasil.com" target="_blank">▸ Conheça o Cebio Brasil</a></li>
                         </ul>
-                    </div>
+                    </section>
 
                     <!-- Coluna 3: FAPEG -->
-                    <div class="footer-col">
+                    <section class="footer-col">
                         <span class="footer-tag">Fomento & Apoio</span>
                         <h3>FAPEG</h3>
                         <p>Fundação de Amparo à Pesquisa do Estado de Goiás — Promovendo o financiamento e incentivo ao
@@ -238,7 +248,7 @@
                         <ul>
                             <li><a href="https://www.fapeg.go.gov.br" target="_blank">▸ Portal FAPEG</a></li>
                         </ul>
-                    </div>
+                    </section>
 
                 </div>
 
@@ -264,7 +274,7 @@
             </div>
         </footer>
         <!-- FIM DO FOOTER -->
-            
+
     </div>
 
 
