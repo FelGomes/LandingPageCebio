@@ -116,7 +116,7 @@ nav {
 
 .infoMain {
     display: flex;
-    justify-content: flex-start;
+    justify-content: flex-center;
     width: 20%;
     margin-left: 170px;
     margin-top: 55px;
